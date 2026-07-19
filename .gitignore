@@ -138,21 +138,22 @@ dmypy.json
 
 # datasets and projects
 /datasets/
-runs/
 wandb/
 tests/
 .DS_Store
 
-# Local COCO downloads and caches (too large for GitHub)
+# Local COCO downloads / raw dataset (too large for GitHub)
 /coco/
 /annotations/
 *.cache
 _pull_backup/
 
 # Neural Network weights -----------------------------------------------------------------------------------------------
-weights/
+# Track project weights under weights/; ignore other binary weight dumps
 *.weights
 *.pt
+!weights/
+!weights/*.pt
 *.pb
 *.onnx
 *.engine
