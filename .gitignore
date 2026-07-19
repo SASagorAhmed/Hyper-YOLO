@@ -137,15 +137,15 @@ dmypy.json
 .pyre/
 
 # datasets and projects
-datasets/
+/datasets/
 runs/
 wandb/
 tests/
 .DS_Store
 
 # Local COCO downloads and caches (too large for GitHub)
-coco/
-annotations/
+/coco/
+/annotations/
 *.cache
 _pull_backup/
 
